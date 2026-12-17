@@ -204,3 +204,13 @@ footer { background: var(--paper); }
 
 .signature path { stroke: var(--terracota); }
 .signature text { fill: var(--muted); }
+
+/* Retrato no hero (2026-12) */
+.hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
+.hero-retrato { margin: 0; justify-self: end; width: 100%; max-width: 420px; border: 2px solid var(--ink); border-radius: 22px; box-shadow: 8px 8px 0 var(--ink); overflow: hidden; background: #c9c06a; }
+.hero-retrato img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 14%; }
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+  .hero-retrato { justify-self: start; max-width: 360px; box-shadow: 6px 6px 0 var(--ink); }
+  .hero-retrato img { aspect-ratio: 1 / 1; object-position: 50% 12%; }
+}
