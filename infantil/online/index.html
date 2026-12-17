@@ -79,7 +79,7 @@
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "5.0",
-        "reviewCount": "43",
+        "reviewCount": "51",
         "bestRating": "5",
         "worstRating": "1"
       }
@@ -553,7 +553,28 @@
     @media (max-width: 900px) {
       .hero h1 { font-size: clamp(1.75rem, 7vw, 2.4rem); }
     }
+  
+    /* ---------- BLOCOS MIGRADOS DA HOME (2026-12) ---------- */
+    .narrative { max-width: 680px; font-size: 1.08rem; color: var(--ink); }
+    .narrative p { margin: 18px 0; }
+    .narrative p:first-child { font-size: 1.2rem; }
+    .narrative em { font-family: Fraunces, Georgia, serif; font-style: italic; font-weight: 500; color: var(--olive); }
+    .narrative .signoff { margin-top: 36px; font-family: "Caveat", cursive; font-size: 1.7rem; color: var(--olive); }
+    .manifesto { max-width: 720px; font-size: 1.12rem; line-height: 1.7; }
+    .manifesto h3 { font-size: 1.4rem; margin: 36px 0 12px; display: flex; align-items: baseline; gap: 14px; }
+    .manifesto h3 .num { font-size: 0.85rem; color: var(--olive); font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; font-family: Outfit, sans-serif; display: inline; margin: 0; }
+    .manifesto h3:first-of-type { margin-top: 0; }
+    .manifesto p { color: var(--ink); }
+    .signature { margin-top: 32px; max-width: 280px; height: auto; overflow: visible; }
+    .signature text { font-family: Outfit, sans-serif; font-size: 11px; }
+    .cases { display: grid; gap: 28px; max-width: 880px; }
+    .case { display: grid; grid-template-columns: 80px 1fr; gap: 28px; padding: 28px 0; border-top: 1px solid var(--line); }
+    .case:last-child { border-bottom: 1px solid var(--line); }
+    .case .marker { font-family: Fraunces, serif; font-size: 2.6rem; line-height: 1; color: var(--olive); font-weight: 500; font-style: italic; }
+    .case p { color: var(--muted); font-size: 0.98rem; }
+    @media (max-width: 600px) { .case { grid-template-columns: 56px 1fr; gap: 16px; } }
   </style>
+  <link rel="stylesheet" href="/css/identidade.css?v=1" />
 </head>
 <body>
   <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -638,7 +659,7 @@
               </div>
               <div class="hero-proof-text">
                           <strong>5,0 estrelas no Google</strong><br>
-                          <span>43 avaliações no Google</span>
+                          <span>51 avaliações no Google</span>
                         </div>
             </div>
             <div class="chips">
@@ -712,18 +733,60 @@
       </div>
     </section>
 
+    <!-- COMO FUNCIONA (texto corrido) -->
+    <section class="section" id="na-pratica">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">A primeira consulta</span>
+          <h2>Como funciona, na prática.</h2>
+        </div>
+        <div class="narrative">
+          <p>A sessão dura em torno de 50 minutos. <em>Você chega com a história do seu filho na cabeça</em>, em casa, na escola, desde quando mudou. Eu escuto. Sem interrupção, sem pressa.</p>
+          <p>Depois, chamo seu filho pra conversar no ritmo dele. Pode ser por cinco minutos, pode ser por quarenta. Não tem certo. Às vezes quem mais me fala na consulta é a mãe. Às vezes é a criança que não queria estar ali e no fim não quer ir embora. Eu trabalho com o que aparece.</p>
+          <p>Quando a criança sai, a gente conversa de novo, só os pais e eu. Eu explico o que pode estar acontecendo. Se precisa de medicação, eu falo. Se não precisa, eu também falo. <em>Combino o próximo passo junto com vocês</em>: pode ser retorno em trinta dias, encaminhamento pra psicólogo, ou, quando é o caso, só observar por mais um tempo.</p>
+          <p>O objetivo é que vocês saiam com clareza, não com um rótulo apressado.</p>
+          <div class="signoff">Guilherme</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO EU TRABALHO (manifesto) -->
+    <section class="section paper" id="como-trabalho">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Como eu trabalho</span>
+          <h2>Três coisas que eu quero que você saiba antes de marcar.</h2>
+        </div>
+        <div class="manifesto">
+          <h3><span class="num">Primeiro</span> Criança não é adulto pequeno.</h3>
+          <p>O que funciona pra depressão num adulto de quarenta anos não funciona, e muitas vezes nem se aplica, pra uma criança de sete. Boa parte do meu trabalho é entender o contexto: família, escola, fase do desenvolvimento, o que tá rolando na vida dela. Medicação entra quando precisa. Terapia entra quase sempre. Mas o ponto de partida é escutar, não receitar.</p>
+
+          <h3><span class="num">Segundo</span> Eu não tenho pressa com diagnóstico.</h3>
+          <p>Prefiro demorar do que rotular cedo demais. Tem criança que precisa de duas, três consultas antes de a gente entender o que tá acontecendo. Isso é normal, não é enrolação. O rótulo carrega consequências, na escola, na família, na autoestima dela. Eu só coloco quando tenho convicção razoável.</p>
+
+          <h3><span class="num">Terceiro</span> Nem toda criança precisa de mim.</h3>
+          <p>Às vezes o que ela precisa é de um psicólogo, um fonoaudiólogo, uma mudança na escola, ou só mais tempo. Eu falo quando é o caso. Se eu achar que outro profissional pode te ajudar mais do que eu, eu te falo. Meu interesse não é te manter como paciente, é que seu filho fique bem.</p>
+        </div>
+        <!-- assinatura manuscrita -->
+        <svg class="signature" viewBox="0 0 220 70" fill="none" aria-label="Assinatura">
+          <path d="M10 45 C 22 18, 38 12, 56 32 C 70 48, 80 30, 92 22 C 102 16, 112 28, 122 38 L 138 50 M 132 32 L 150 18 L 168 38 L 184 22 C 196 12, 206 30, 200 50" stroke="#5f5a32" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="10" y="65" font-family="Caveat, cursive" font-size="14" fill="#5f5a32">Guilherme Mota · CRM-RJ 52.125913-0</text>
+        </svg>
+      </div>
+    </section>
+
     <section class="section sand" id="proof">
       <div class="wrap">
         <div class="section-head">
                   <span class="eyebrow">Avaliações</span>
                   <h2>Avaliações no Google.</h2>
-                  <p>Nota 5,0 em 43 avaliações públicas no Google, sobre todo o meu atendimento. Abaixo, trechos publicados.</p>
+                  <p>Nota 5,0 em 51 avaliações públicas no Google, sobre todo o meu atendimento. Abaixo, trechos publicados.</p>
                 </div>
         <div class="proof">
           <div class="proof-score">
             <span class="num">5,0</span>
             <div class="stars">★★★★★</div>
-            <div class="count">43 avaliações no Google</div>
+            <div class="count">51 avaliações no Google</div>
           </div>
           <div class="proof-reviews">
             <div class="proof-review">
@@ -754,6 +817,36 @@
                   <article class="card"><h3>Esgotamento · Burnout</h3><p>Adolescente exausto. Escola, telas e futuro pesando junto.</p></article>
                 </div>
         <p class="micro-cta">Ficou com dúvidas? <a href="https://wa.me/5551983300503?text=Ol%C3%A1!%20Vi%20o%20site%20e%20quero%20conversar%20sobre%20psiquiatria%20infantil." target="_blank" rel="noopener">Fale comigo no WhatsApp</a></p>
+      </div>
+    </section>
+
+    <!-- DO CONSULTÓRIO (mini-histórias) -->
+    <section class="section sand" id="casos">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Do consultório</span>
+          <h2>O que às vezes está por trás da queixa.</h2>
+        </div>
+        <div class="cases">
+          <article class="case">
+            <div class="marker">i.</div>
+            <div>
+              <p>Recusa para comer pode ter relação com medo ou ansiedade, não só com a comida.</p>
+            </div>
+          </article>
+          <article class="case">
+            <div class="marker">ii.</div>
+            <div>
+              <p>Notas caindo nem sempre é preguiça. Sono, ansiedade, aprendizagem e a rotina da casa entram na conversa.</p>
+            </div>
+          </article>
+          <article class="case">
+            <div class="marker">iii.</div>
+            <div>
+              <p>Adolescente que quase não fala na consulta não é falta de interesse. Às vezes leva algumas conversas.</p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
